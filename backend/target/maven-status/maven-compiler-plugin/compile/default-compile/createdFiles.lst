@@ -1,0 +1,4 @@
+com\taskbit\controller\TaskController.class
+com\taskbit\model\Task.class
+com\taskbit\TaskbitApplication.class
+com\taskbit\repository\TaskRepository.class
